@@ -7,40 +7,57 @@
   <title>星轨计划·北京 — 把整座北京地铁装进口袋</title>
   <meta name="description" content="星轨计划·北京是一款面向北京地铁的出行与线路探索应用：全量线路信息、本地线路图、动态运行图、路线规划与实用工具箱。">
   <meta property="og:title" content="星轨计划·北京 — 把整座北京地铁装进口袋">
-  <meta property="og:description" content="全量线路百科、本地线路图、动态运行图与 20+ 出行工具。">
+  <meta property="og:description" content="星轨计划·北京是一款面向北京地铁的出行与线路探索应用：全量线路信息、本地线路图、动态运行图、路线规划与实用工具箱。">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/screenshots/home.png">
+  <meta property="og:url" content="https://next-beijing-prism.github.io/website/">
+  <meta property="og:image" content="https://next-beijing-prism.github.io/website/assets/screenshots/home.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://next-beijing-prism.github.io/website/">
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
+  <script>try{var t=localStorage.getItem('stb-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"星轨计划·北京","operatingSystem":"Android 8.0+","applicationCategory":"TravelApplication","softwareVersion":"2.0.0.0","description":"面向北京地铁的出行与线路探索应用：全量线路信息、本地线路图、动态运行图、路线规划与实用工具箱。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
+  </script>
 </head>
-<body>
+<body data-page="index.html">
   <a class="skip-link" href="#main">跳到主要内容</a>
   <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="page-veil" aria-hidden="true"></div>
 
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <a class="brand" href="#top" aria-label="星轨计划·北京 首页">
+      <a class="brand" href="index.html" aria-label="星轨计划·北京 首页">
         <span class="brand-logo"><img src="assets/logo.png" alt="" width="40" height="40"></span>
         <span class="brand-text">
           <strong>星轨计划·北京</strong>
           <span>STARTRACK BEIJING</span>
         </span>
       </a>
-
       <nav class="site-nav" id="siteNav" aria-label="主导航">
-        <a href="#features">功能</a>
-        <a href="#gallery">截图</a>
-        <a href="#data">线路数据</a>
-        <a href="#download">下载</a>
-        <a href="#changelog">更新日志</a>
+        <a href="index.html" class="is-active" aria-current="page">首页</a>
+        <a href="features.html">功能</a>
+        <a href="gallery.html">截图</a>
+        <a href="lines.html">线路</a>
+        <a href="tools.html">工具</a>
+        <a href="download.html">下载</a>
+        <a href="changelog.html">更新日志</a>
+        <a href="about.html">关于</a>
       </nav>
-
       <div class="header-actions">
-        <a class="header-github" href="https://github.com/next-beijing-prism" target="_blank" rel="noopener" aria-label="访问 GitHub 组织">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22.02c.56.1.77-.25.77-.55v-1.94c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.27-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.66.78.55A11.3 11.3 0 0 0 12 .7Z"/></svg>
-        </a>
-        <a class="header-cta" href="#download">获取正式版</a>
+        <button class="icon-btn" id="paletteBtn" type="button" aria-label="搜索全站（Ctrl+K）" title="搜索全站 Ctrl+K">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="icon-btn icon-btn-round" id="themeToggle" type="button" aria-label="切换深色 / 浅色模式" title="深色 / 浅色">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg>
+        </button>
+        <a class="header-github" href="https://github.com/next-beijing-prism" target="_blank" rel="noopener" aria-label="访问 GitHub 组织"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22.02c.56.1.77-.25.77-.55v-1.94c-3.12.68-3.78-1.5-3.78-1.5-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.63 5.27-5.13 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.66.78.55A11.3 11.3 0 0 0 12 .7Z"/></svg></a>
+        <a class="header-cta magnetic" href="download.html">获取正式版</a>
         <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="siteNav">
           <span></span><span></span>
         </button>
@@ -75,17 +92,17 @@
             <strong>星轨计划·北京</strong> 把线路图、运行图、换乘规划与实用工具，收进一块发光的屏幕里。
           </p>
           <div class="hero-actions reveal" style="--delay:.24s">
-            <a class="btn btn-primary" href="#download">
+            <a class="btn btn-primary" href="download.html">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
               下载 Android 正式版
             </a>
-            <a class="btn btn-ghost" href="#gallery">先看实机截图 <span aria-hidden="true">↘</span></a>
+            <a class="btn btn-ghost" href="gallery.html">先看实机截图 <span aria-hidden="true">↘</span></a>
           </div>
           <dl class="hero-stats reveal" style="--delay:.32s">
-            <div><dt>线路</dt><dd>43<small>条</small></dd></div>
-            <div><dt>站点</dt><dd>527<small>座</small></dd></div>
-            <div><dt>主题皮肤</dt><dd>6<small>套</small></dd></div>
-            <div><dt>实用工具</dt><dd>20<small>+</small></dd></div>
+            <div><dt>线路</dt><dd data-count="43">0<small>条</small></dd></div>
+            <div><dt>站点</dt><dd data-count="527">0<small>座</small></dd></div>
+            <div><dt>主题皮肤</dt><dd data-count="6">0<small>套</small></dd></div>
+            <div><dt>实用工具</dt><dd data-count="20">0<small>+</small></dd></div>
           </dl>
         </div>
 
@@ -106,13 +123,13 @@
             </div>
             <div class="float-tag float-tag-b">
               <span class="live-dot"></span>
-              <span>本地线路图 · 离线可用</span>
+              <span>本地线路图 · 离线可用</span><span class="float-clock" id="bjClock" aria-label="北京时间"></span>
             </div>
           </div>
         </div>
       </div>
+      <a class="scroll-hint" href="#features" aria-label="向下滚动查看功能"><span class="scroll-hint-mouse"><i></i></span>向下探索</a>
     </section>
-
     <!-- LINE TICKER -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
@@ -164,7 +181,6 @@
         </div>
       </div>
     </div>
-
     <!-- FEATURES -->
     <section class="section features" id="features">
       <div class="section-head">
@@ -176,7 +192,7 @@
       </div>
 
       <div class="bento">
-        <article class="feature-card feature-wide reveal">
+        <article class="feature-card spotlight tilt feature-wide reveal">
           <div class="feature-copy">
             <span class="feature-num">01</span>
             <h3>全量线路百科</h3>
@@ -207,7 +223,7 @@
           </div>
         </article>
 
-        <article class="feature-card feature-map reveal" style="--delay:.08s">
+        <article class="feature-card spotlight tilt feature-map reveal" style="--delay:.08s">
           <div class="feature-copy">
             <span class="feature-num">02</span>
             <h3>本地线路图<br>与配线图</h3>
@@ -218,7 +234,7 @@
           </div>
         </article>
 
-        <article class="feature-card feature-small reveal">
+        <article class="feature-card spotlight tilt feature-small reveal">
           <span class="feature-num">03</span>
           <div class="feature-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32"><path d="M5 21h22M9 21V9.5L16 5l7 4.5V21"/><circle cx="12" cy="21" r="2.4"/><circle cx="20" cy="21" r="2.4"/><path d="M12 10.5h8"/></svg>
@@ -228,7 +244,7 @@
           <span class="feature-link">运行图 · 时刻表</span>
         </article>
 
-        <article class="feature-card feature-small reveal" style="--delay:.06s">
+        <article class="feature-card spotlight tilt feature-small reveal" style="--delay:.06s">
           <span class="feature-num">04</span>
           <div class="feature-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32"><path d="M6 25c5-1 3.5-8 8-9s4-6 9-8"/><circle cx="6" cy="25" r="2.5"/><circle cx="23" cy="8" r="2.5"/><path d="M16 6h10v6" stroke-dasharray="2 3"/></svg>
@@ -238,7 +254,7 @@
           <span class="feature-link">时间优先 · 少换乘</span>
         </article>
 
-        <article class="feature-card feature-small reveal" style="--delay:.12s">
+        <article class="feature-card spotlight tilt feature-small reveal" style="--delay:.12s">
           <span class="feature-num">05</span>
           <div class="feature-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32"><rect x="5" y="5" width="9" height="9" rx="2.5"/><rect x="18" y="5" width="9" height="9" rx="2.5"/><rect x="5" y="18" width="9" height="9" rx="2.5"/><path d="M22.5 18v9M18 22.5h9"/></svg>
@@ -248,7 +264,7 @@
           <span class="feature-link">离线工具 · 末班车提醒</span>
         </article>
 
-        <article class="feature-strip reveal">
+        <article class="feature-strip spotlight reveal">
           <div class="strip-copy">
             <span class="feature-num">06</span>
             <h3>六套主题皮肤，明暗随心</h3>
@@ -265,7 +281,6 @@
         </article>
       </div>
     </section>
-
     <!-- GALLERY -->
     <section class="section gallery" id="gallery">
       <div class="section-head section-head-dark">
@@ -277,50 +292,56 @@
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
-        <figure class="shot reveal" data-caption="首页 · 下一站北京，常用功能一眼直达">
+        <figure class="shot reveal" data-cat="home" data-caption="首页 · 下一站北京，常用功能一眼直达">
           <button class="shot-btn" type="button" aria-label="放大查看首页截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/home.png" alt="首页：下一站北京与常用功能"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/home.png" alt="首页：下一站北京与常用功能"></div></div>
           </button>
           <figcaption><span>01</span><div><strong>首页</strong><small>下一站北京，常用功能一眼直达</small></div></figcaption>
         </figure>
 
-        <figure class="shot reveal" style="--delay:.06s" data-caption="线路详情 · 参数、运营信息与站点时间轴">
+        <figure class="shot reveal" data-cat="lines" style="--delay:.06s" data-caption="线路详情 · 参数、运营信息与站点时间轴">
           <button class="shot-btn" type="button" aria-label="放大查看线路详情截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/line-detail.png" alt="线路详情页：线路参数与站点时间轴"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/line-detail.png" alt="线路详情页：线路参数与站点时间轴"></div></div>
           </button>
           <figcaption><span>02</span><div><strong>线路详情</strong><small>参数、运营信息与站点时间轴</small></div></figcaption>
         </figure>
 
-        <figure class="shot reveal" style="--delay:.12s" data-caption="线路信息 · 43 条线路，分组筛选与搜索">
+        <figure class="shot reveal" data-cat="lines" style="--delay:.12s" data-caption="线路信息 · 43 条线路，分组筛选与搜索">
           <button class="shot-btn" type="button" aria-label="放大大线路信息列表截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/lines.png" alt="线路信息列表页：分组筛选与搜索"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/lines.png" alt="线路信息列表页：分组筛选与搜索"></div></div>
           </button>
           <figcaption><span>03</span><div><strong>线路信息</strong><small>43 条线路，分组筛选与搜索</small></div></figcaption>
         </figure>
 
-        <figure class="shot reveal" data-caption="本地线路图 · 深色模式下的北京线网">
+        <figure class="shot reveal" data-cat="map" data-caption="本地线路图 · 深色模式下的北京线网">
           <button class="shot-btn" type="button" aria-label="放大查看线路图截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/map.png" alt="深色模式下的北京地铁线路图"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/map.png" alt="深色模式下的北京地铁线路图"></div></div>
           </button>
           <figcaption><span>04</span><div><strong>本地线路图</strong><small>深色模式下的北京线网</small></div></figcaption>
         </figure>
 
-        <figure class="shot reveal" style="--delay:.06s" data-caption="工具箱 · 票价、末班车、运行图与离线工具">
+        <figure class="shot reveal" data-cat="tools" style="--delay:.06s" data-caption="工具箱 · 票价、末班车、运行图与离线工具">
           <button class="shot-btn" type="button" aria-label="放大查看工具箱截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/tools.png" alt="工具箱页面：常用工具与全部工具"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/tools.png" alt="工具箱页面：常用工具与全部工具"></div></div>
           </button>
           <figcaption><span>05</span><div><strong>工具箱</strong><small>票价、末班车、运行图与离线工具</small></div></figcaption>
         </figure>
 
-        <figure class="shot reveal" style="--delay:.12s" data-caption="欢迎引导 · 选择外观，开始探索">
+        <figure class="shot reveal" data-cat="welcome" style="--delay:.12s" data-caption="欢迎引导 · 选择外观，开始探索">
           <button class="shot-btn" type="button" aria-label="放大查看欢迎引导截图">
-            <div class="phone phone-shot"><div class="phone-screen"><img src="assets/screenshots/welcome-theme.png" alt="欢迎引导：选择浅色、深色或跟随系统"></div></div>
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/welcome-theme.png" alt="欢迎引导：选择浅色、深色或跟随系统"></div></div>
           </button>
           <figcaption><span>06</span><div><strong>欢迎引导</strong><small>选择外观，开始探索</small></div></figcaption>
         </figure>
+
+        <figure class="shot reveal" data-cat="welcome" data-caption="设置 · 主题、搜索与个性化选项">
+          <button class="shot-btn" type="button" aria-label="放大查看设置截图">
+            <div class="phone phone-shot"><div class="phone-screen"><img loading="lazy" src="assets/screenshots/settings.png" alt="设置页面：主题与个性化选项" loading="lazy"></div></div>
+          </button>
+          <figcaption><span>07</span><div><strong>设置</strong><small>主题、搜索与个性化选项</small></div></figcaption>
+        </figure>
       </div>
     </section>
-
     <!-- DATA -->
     <section class="section data-section" id="data">
       <div class="section-head">
@@ -332,10 +353,10 @@
       </div>
 
       <div class="data-numbers">
-        <div class="data-number reveal"><strong>43</strong><span>条线路</span><small>含规划与暂未开通</small></div>
-        <div class="data-number reveal" style="--delay:.06s"><strong>527</strong><span>座站点</span><small>含换乘与未开通标记</small></div>
-        <div class="data-number reveal" style="--delay:.12s"><strong>7</strong><span>大分类</span><small>地铁 · 市郊 · 机场捷运</small></div>
-        <div class="data-number reveal" style="--delay:.18s"><strong>20<sup>+</sup></strong><span>项工具</span><small>覆盖通勤与探索</small></div>
+        <div class="data-number reveal"><strong data-count="43">0</strong><span>条线路</span><small>含规划与暂未开通</small></div>
+        <div class="data-number reveal" style="--delay:.06s"><strong data-count="527">0</strong><span>座站点</span><small>含换乘与未开通标记</small></div>
+        <div class="data-number reveal" style="--delay:.12s"><strong data-count="7">0</strong><span>大分类</span><small>地铁 · 市郊 · 机场捷运</small></div>
+        <div class="data-number reveal" style="--delay:.18s"><strong data-count="20">0<sup>+</sup></strong><span>项工具</span><small>覆盖通勤与探索</small></div>
       </div>
 
       <div class="data-palette reveal" aria-label="部分线路配色">
@@ -352,7 +373,6 @@
       </div>
       <p class="data-note reveal">* 线路与站点数量会随源数据更新而变化；运营信息请以北京地铁及相关运营单位官方发布为准。</p>
     </section>
-
     <!-- DOWNLOAD -->
     <section class="section download" id="download">
       <div class="download-glow" aria-hidden="true"></div>
@@ -384,7 +404,7 @@
           </div>
         </div>
 
-        <div class="boarding-pass reveal" style="--delay:.12s" aria-hidden="true">
+        <div class="boarding-pass tilt reveal" style="--delay:.12s" aria-hidden="true">
           <div class="pass-top">
             <div class="pass-brand">
               <img src="assets/logo.png" alt="" width="46" height="46">
@@ -408,17 +428,16 @@
         </div>
       </div>
     </section>
-
-    <!-- CHANGELOG -->
+    
+    <!-- CHANGELOG PREVIEW -->
     <section class="section changelog" id="changelog">
       <div class="section-head">
         <div class="section-index reveal"><span>05</span> / 更新日志</div>
         <div class="section-head-row">
           <h2 class="section-title reveal">这一次，<br>更新了什么。</h2>
-          <p class="section-lead reveal" style="--delay:.08s">当前正式版 2.0.0.0 · 2026-12-26</p>
+          <p class="section-lead reveal" style="--delay:.08s">当前正式版 2.0.0.0 · 2026-12-26。完整日志共 25 条，可按新增 / 优化 / 修复筛选搜索。</p>
         </div>
       </div>
-
       <ol class="change-list">
         <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>全新 2.0 界面：站牌志、星轨、导向牌、中轴、金台、青穹六套主题，配套液态玻璃材质与页面切换动效；设置页新增搜索，可快速定位所有设置项</p></li>
         <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>线路地图全面升级：按官方线路图重绘线网几何与站点/换乘绘制，支持中 / 中英 / EN 三态语言与六套皮肤；红庙站接入 14 号线换乘并支持 22 号线站内换乘</p></li>
@@ -426,43 +445,43 @@
         <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>线路信息全新升级：接入北京全量线路数据（43 条线路），支持站点、换乘、参数、车辆与发展历程查看，并内嵌本地线路图；首页搜索支持站点与线路直达</p></li>
         <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>新增「我的历史」并重设计「我的」页；工具箱与线路地图支持自定义常用工具，两页顶部常用区可编辑增删并本机持久化</p></li>
         <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>卡片系统新增 106 张交通卡卡面与换卡面功能：卡面按 85.6 × 53.98 展示，仅保留卡号与余额，支持按城市/卡名搜索或按发卡信息自动匹配；读卡扩展支持住建部 CPU 卡、FeliCa（八达通 / 深圳通 / Suica）与 MIFARE Classic</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>动态运行图全新升级：新增时间轴精细调节、多档倍速与高峰 / 首末班快捷时刻，时刻表统一为动态运行图单一数据源，线路地图与动态运行图接入六套皮肤</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>星轨社区接入并全面公开：资讯页可直接浏览并合并社区话题；设置页内可绑定社区账号、编辑/拉取资料并同步完整档案；社区资料并入「我的」顶部账户卡，无需管理码即可使用</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>Android 端新增星轨社区原生内嵌页：支持跨域在应用内打开论坛，具备原生返回导航、发布话题与更多底部菜单，可打开社区首页、导航、账号登录、刷新与浏览器打开</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>时刻表等功能接入 22 号线官方标识：从视觉系统素材库提取经典样式 22 号线标识，应用于时刻表线路列表、线路详情与刷卡记录等位置</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>票价计算新增「站间距查询」：可任选同线两站查询精确米数，非相邻站展示逐段明细，支持展开全线逐站间距列表；原「逐站距离」改为精确米数为主、公里为辅</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-feature">新增</span><p>星轨社区头像本地缓存：进入「我的」页先展示本地缓存头像与资料，再后台刷新；刷新失败保留缓存，不再出现空白头像</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>星轨社区内嵌页 UI 与 App 整体统一：原生顶栏精简为「返回 + 居中标题 + 发布话题 + 更多」，跟随皮肤与明暗模式；论坛网页注入 App 主题样式，话题列表、分类卡片、正文、按钮、输入框、菜单弹层与用户页均随当前皮肤、圆角与字号变化</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>线路地图控件、选点引导、站点弹窗与状态条接入液态玻璃材质，手势操作期间自动降级保证流畅</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>配线图引擎正式命名为「星图引擎 StarMap」并在信息面板展示引擎与渲染信息，移除进入配线图前的性能提示弹窗</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>地图页隐藏「远期规划」入口；欢迎引导与设置页隐藏字号调整入口，已有字号设置继续兼容</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>「我的」页主头像直接使用已绑定的星轨社区头像，社区头像加载失败或不可用时自动回退原用户头像；移除社区头像右下角小徽标</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>所有主题的高亮选项卡圆角与底部导航保持一致；首页主视觉与轮播图按主题重新适配，站牌志主题保留新版主视觉</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-improve">优化</span><p>卡面图片全部转为 WebP，安装包体积明显缩小，加载与切换更轻快</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>更新检测优先比较 versionCode，修复同主版本内测迭代（如 beta13 → beta99）无法识别更新的问题</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>修复线路地图拖拽、缩放与动画帧刷新时站名文字消失，以及偶发无法打开的问题：初始化增加尺寸重试、异常兜底与重新加载入口，并监听容器尺寸变化自适应重绘</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>修复欢迎页在非 TabBar 场景隐藏导航栏时的未捕获失败提示，以及测试工具跳转主题页与完成页的步骤偏移</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>修复社区内嵌页顶部按钮过多、标题可误触跳转首页与页面样式割裂的问题，并重做加载失败状态：App 风格错误卡片、重试、用浏览器打开与返回社区首页入口</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>未配置服务器地址时，「我的」顶部账户卡不再显示「未配置」标签（账户操作菜单中的连接开关保持不变）</p></li>
-        <li class="change-item reveal"><span class="change-tag tag-fix">修复</span><p>修复配线图部分曲线异常变为虚线、站点出现异常粗描边与红色外框的问题</p></li>
       </ol>
+      <div class="section-more reveal"><a class="btn btn-ghost magnetic" href="changelog.html">查看完整更新日志 <span aria-hidden="true">→</span></a></div>
+    </section>
+    
+    <!-- EXPLORE -->
+    <section class="section explore">
+      <div class="section-head">
+        <div class="section-index reveal"><span>06</span> / 继续探索</div>
+        <div class="section-head-row">
+          <h2 class="section-title reveal">官网不止一页，<br>每一站都有风景。</h2>
+          <p class="section-lead reveal" style="--delay:.08s">按 Ctrl+K 可以随时搜索全站；也可以从下面任意一站上车。</p>
+        </div>
+      </div>
+      <div class="explore-grid">
+        <a class="explore-card spotlight tilt reveal" href="features.html"><span class="explore-num">01</span><h3>功能详解</h3><p>线路百科、本地线路图、动态运行图与六套主题，逐项拆开看。</p><span class="explore-go">前往功能页 →</span></a>
+        <a class="explore-card spotlight tilt reveal" style="--delay:.06s" href="gallery.html"><span class="explore-num">02</span><h3>实机截图</h3><p>七张真实界面截图，可筛选、放大、左右滑动细看。</p><span class="explore-go">前往截图页 →</span></a>
+        <a class="explore-card spotlight tilt reveal" style="--delay:.12s" href="lines.html"><span class="explore-num">03</span><h3>线路探索</h3><p>搜索、筛选并收藏北京轨道线路，复制线路色与名称。</p><span class="explore-go">前往线路页 →</span></a>
+        <a class="explore-card spotlight tilt reveal" href="tools.html"><span class="explore-num">04</span><h3>出行工具</h3><p>票价估算、行程估时、末班车倒计时，打开网页就能用。</p><span class="explore-go">前往工具页 →</span></a>
+        <a class="explore-card spotlight tilt reveal" style="--delay:.06s" href="download.html"><span class="explore-num">05</span><h3>下载正式版</h3><p>Android 2.0.0.0 正式版、安装步骤与 SHA-256 校验。</p><span class="explore-go">前往下载页 →</span></a>
+        <a class="explore-card spotlight tilt reveal" style="--delay:.12s" href="about.html"><span class="explore-num">06</span><h3>关于与 FAQ</h3><p>这款应用是什么、数据从哪来、问题去哪反馈。</p><span class="explore-go">前往关于页 →</span></a>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-brand">
-        <img src="assets/logo.png" alt="" width="44" height="44">
-        <div>
-          <strong>星轨计划·北京</strong>
-          <span>沿着轨道，读懂北京。</span>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="44" height="44">
+          <div>
+            <strong>星轨计划·北京</strong>
+            <span>沿着轨道，读懂北京。</span>
+          </div>
+          <button class="share-btn" id="shareBtn" type="button">分享本站</button>
+          <button class="share-btn" id="installBtn" type="button" hidden>安装为应用</button>
         </div>
-      </div>
-      <div class="footer-links">
-        <a href="#features">功能</a>
-        <a href="#gallery">截图</a>
-        <a href="#download">下载</a>
-        <a href="https://github.com/next-beijing-prism" target="_blank" rel="noopener">GitHub</a>
+        <nav class="footer-cols" aria-label="页脚导航"><div class="footer-col"><h3>探索</h3><a href="features.html">功能详解</a><a href="gallery.html">实机截图</a><a href="lines.html">线路探索</a><a href="tools.html">出行工具</a></div><div class="footer-col"><h3>获取</h3><a href="download.html">下载正式版</a><a href="changelog.html">更新日志</a><a href="https://github.com/next-beijing-prism/app-updater/releases" target="_blank" rel="noopener">GitHub 发布页</a></div><div class="footer-col"><h3>关于</h3><a href="about.html">关于与 FAQ</a><a href="https://github.com/next-beijing-prism" target="_blank" rel="noopener">GitHub 组织</a><a href="https://github.com/next-beijing-prism/website" target="_blank" rel="noopener">官网源码</a></div></nav>
       </div>
       <p class="footer-disclaimer">星轨计划·北京是独立开发的非官方应用，与北京市地铁运营有限公司及其他轨道交通运营单位无隶属或合作关系。线路、站点与运营信息来自公开资料，仅供出行参考，请以官方发布为准。</p>
       <div class="footer-bottom">
@@ -472,7 +491,6 @@
     </div>
   </footer>
 
-  <!-- LIGHTBOX -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="查看应用截图" hidden>
     <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭截图预览">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
@@ -482,7 +500,7 @@
     </button>
     <figure class="lightbox-figure">
       <div class="phone phone-lightbox"><div class="phone-screen"><img id="lightboxImg" src="" alt=""></div></div>
-      <figcaption id="lightboxCaption"></figcaption>
+      <figcaption><span id="lightboxCaption"></span><span class="lightbox-count" id="lightboxCount"></span></figcaption>
     </figure>
     <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="下一张截图">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>

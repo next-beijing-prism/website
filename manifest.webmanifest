@@ -1,0 +1,14 @@
+{
+  "name": "星轨计划·北京",
+  "short_name": "星轨计划",
+  "description": "把整座北京地铁装进口袋：线路百科、本地线路图、动态运行图与实用工具。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    { "src": "assets/logo.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" }
+  ]
+}
